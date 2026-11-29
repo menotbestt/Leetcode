@@ -229,6 +229,7 @@ Tracking my Leetcoding progress!
 | [0198-house-robber](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0213-house-robber-ii/) | Medium |
 | [0233-number-of-digit-one](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0233-number-of-digit-one/) | Hard |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0322-coin-change/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0516-longest-palindromic-subsequence/) | Medium |
@@ -324,6 +325,7 @@ Tracking my Leetcoding progress!
 | [0079-word-search](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0079-word-search/) | Medium |
 | [0091-decode-ways](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0091-decode-ways/) | Medium |
 | [0097-interleaving-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0097-interleaving-string/) | Medium |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 | [0257-binary-tree-paths](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0257-binary-tree-paths/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0316-remove-duplicate-letters/) | Medium |
 | [0409-longest-palindrome](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0409-longest-palindrome/) | Easy |
@@ -344,6 +346,7 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0022-generate-parentheses/) | Medium |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -411,6 +414,7 @@ Tracking my Leetcoding progress!
 | [0050-powx-n](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0062-unique-paths/) | Medium |
 | [0233-number-of-digit-one](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0233-number-of-digit-one/) | Hard |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0779-k-th-symbol-in-grammar/) | Medium |
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
@@ -431,6 +435,7 @@ Tracking my Leetcoding progress!
 | ------- | ------- |
 | [0050-powx-n](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0050-powx-n/) | Medium |
 | [0233-number-of-digit-one](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0233-number-of-digit-one/) | Hard |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0779-k-th-symbol-in-grammar/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
@@ -488,4 +493,8 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3411-maximum-subarray-with-equal-products/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
 <!---LeetCode Topics End-->
