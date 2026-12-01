@@ -335,6 +335,7 @@ Tracking my Leetcoding progress!
 | [0988-smallest-string-starting-from-leaf](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1143-longest-common-subsequence/) | Medium |
+| [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2719-count-of-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2719-count-of-integers/) | Hard |
@@ -420,6 +421,7 @@ Tracking my Leetcoding progress!
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
 | [1012-numbers-with-repeated-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/1012-numbers-with-repeated-digits/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
+| [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
 | [2719-count-of-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2719-count-of-integers/) | Hard |
 | [2827-number-of-beautiful-integers-in-the-range](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2827-number-of-beautiful-integers-in-the-range/) | Hard |
 | [2999-count-the-number-of-powerful-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
@@ -492,9 +494,18 @@ Tracking my Leetcoding progress!
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0241-different-ways-to-add-parentheses/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
 <!---LeetCode Topics End-->
