@@ -182,6 +182,7 @@ Tracking my Leetcoding progress!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1472-design-browser-history](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1472-design-browser-history/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2140-solving-questions-with-brainpower/) | Medium |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2658-maximum-number-of-fish-in-a-grid/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -205,6 +206,7 @@ Tracking my Leetcoding progress!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0594-longest-harmonious-subsequence/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -422,6 +424,7 @@ Tracking my Leetcoding progress!
 | [1012-numbers-with-repeated-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/1012-numbers-with-repeated-digits/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2719-count-of-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2719-count-of-integers/) | Hard |
 | [2827-number-of-beautiful-integers-in-the-range](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2827-number-of-beautiful-integers-in-the-range/) | Hard |
 | [2999-count-the-number-of-powerful-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
@@ -495,6 +498,7 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [3411-maximum-subarray-with-equal-products](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -504,8 +508,14 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1447-simplified-fractions/) | Medium |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 <!---LeetCode Topics End-->
