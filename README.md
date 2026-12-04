@@ -314,6 +314,7 @@ Tracking my Leetcoding progress!
 | [0141-linked-list-cycle](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0141-linked-list-cycle/) | Easy |
 | [0567-permutation-in-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0567-permutation-in-string/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -346,6 +347,7 @@ Tracking my Leetcoding progress!
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2999-count-the-number-of-powerful-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/3519-count-numbers-with-non-decreasing-digits/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
