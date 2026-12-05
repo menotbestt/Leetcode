@@ -98,6 +98,7 @@ Tracking my Leetcoding progress!
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1472-design-browser-history](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1472-design-browser-history/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -347,6 +348,7 @@ Tracking my Leetcoding progress!
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2999-count-the-number-of-powerful-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/3519-count-numbers-with-non-decreasing-digits/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -484,6 +486,7 @@ Tracking my Leetcoding progress!
 | ------- | ------- |
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
