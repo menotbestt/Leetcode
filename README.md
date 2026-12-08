@@ -183,6 +183,7 @@ Tracking my Leetcoding progress!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1472-design-browser-history](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1472-design-browser-history/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2140-solving-questions-with-brainpower/) | Medium |
+| [2256-minimum-average-difference](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2658-maximum-number-of-fish-in-a-grid/) | Medium |
@@ -409,6 +410,7 @@ Tracking my Leetcoding progress!
 | [0713-subarray-product-less-than-k](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
+| [2256-minimum-average-difference](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
