@@ -184,6 +184,7 @@ Tracking my Leetcoding progress!
 | [1472-design-browser-history](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1472-design-browser-history/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2140-solving-questions-with-brainpower/) | Medium |
 | [2256-minimum-average-difference](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2658-maximum-number-of-fish-in-a-grid/) | Medium |
@@ -301,6 +302,7 @@ Tracking my Leetcoding progress!
 | [0567-permutation-in-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0567-permutation-in-string/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0594-longest-harmonious-subsequence/) | Easy |
 | [0740-delete-and-earn](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0740-delete-and-earn/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -488,6 +490,7 @@ Tracking my Leetcoding progress!
 | ------- | ------- |
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
