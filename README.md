@@ -184,6 +184,7 @@ Tracking my Leetcoding progress!
 | [0994-rotting-oranges](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1004-max-consecutive-ones-iii/) | Medium |
 | [1020-number-of-enclaves](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1020-number-of-enclaves/) | Medium |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
@@ -255,6 +256,7 @@ Tracking my Leetcoding progress!
 | [0746-min-cost-climbing-stairs](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0746-min-cost-climbing-stairs/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0907-sum-of-subarray-minimums/) | Medium |
 | [1012-numbers-with-repeated-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/1012-numbers-with-repeated-digits/) | Hard |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1143-longest-common-subsequence/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2140-solving-questions-with-brainpower/) | Medium |
 | [2719-count-of-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2719-count-of-integers/) | Hard |
@@ -555,4 +557,12 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0215-kth-largest-element-in-an-array/) | Medium |
+## Triangulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1039-minimum-score-triangulation-of-polygon/) | Medium |
+## Polygons
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1039-minimum-score-triangulation-of-polygon](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1039-minimum-score-triangulation-of-polygon/) | Medium |
 <!---LeetCode Topics End-->
