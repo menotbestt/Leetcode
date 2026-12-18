@@ -152,6 +152,7 @@ Tracking my Leetcoding progress!
 | [0039-combination-sum](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0051-n-queens/) | Hard |
@@ -231,6 +232,7 @@ Tracking my Leetcoding progress!
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0045-jump-game-ii/) | Medium |
 | [0062-unique-paths](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
@@ -428,6 +430,7 @@ Tracking my Leetcoding progress!
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0045-jump-game-ii/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0316-remove-duplicate-letters/) | Medium |
 | [0409-longest-palindrome](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0409-longest-palindrome/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1081-smallest-subsequence-of-distinct-characters/) | Medium |
