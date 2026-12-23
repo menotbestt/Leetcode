@@ -223,6 +223,7 @@ Tracking my Leetcoding progress!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -319,6 +320,7 @@ Tracking my Leetcoding progress!
 | [0594-longest-harmonious-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0594-longest-harmonious-subsequence/) | Easy |
 | [0740-delete-and-earn](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/0740-delete-and-earn/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -370,6 +372,7 @@ Tracking my Leetcoding progress!
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2999-count-the-number-of-powerful-integers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/3519-count-numbers-with-non-decreasing-digits/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bracket Sequences
@@ -440,6 +443,7 @@ Tracking my Leetcoding progress!
 | [0409-longest-palindrome](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0409-longest-palindrome/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -503,6 +507,7 @@ Tracking my Leetcoding progress!
 | ------- | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/0594-longest-harmonious-subsequence/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1267-count-servers-that-communicate/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
