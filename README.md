@@ -375,6 +375,7 @@ Tracking my Leetcoding progress!
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,6 +471,7 @@ Tracking my Leetcoding progress!
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3747-count-distinct-integers-after-removing-zeros/) | Medium |
 | [3870-count-commas-in-range](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3870-count-commas-in-range/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 | [3966-count-good-integers-in-a-range](https://github.com/menotbestt/Leetcode/tree/main/Python3/Hard/3966-count-good-integers-in-a-range/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -519,6 +521,7 @@ Tracking my Leetcoding progress!
 | [2243-calculate-digit-sum-of-a-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
