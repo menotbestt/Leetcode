@@ -190,6 +190,7 @@ Tracking my Leetcoding progress!
 | [1352-product-of-the-last-k-numbers](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1472-design-browser-history](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1472-design-browser-history/) | Medium |
+| [1929-concatenation-of-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2140-solving-questions-with-brainpower](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2140-solving-questions-with-brainpower/) | Medium |
@@ -518,6 +519,7 @@ Tracking my Leetcoding progress!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1006-clumsy-factorial](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/1006-clumsy-factorial/) | Medium |
+| [1929-concatenation-of-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/1929-concatenation-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/menotbestt/Leetcode/tree/main/Python3/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/menotbestt/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
